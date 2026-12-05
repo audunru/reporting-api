@@ -13,6 +13,11 @@ class NetworkErrorReportBody
 {
     use ReadsTypedValues;
 
+    /**
+     * The browser sends these fields, so the constructor has one parameter for each field.
+     *
+     * @SuppressWarnings(PHPMD.ExcessiveParameterList)
+     */
     public function __construct(
         public readonly ?float $samplingFraction,
         public readonly ?int $elapsedTime,
