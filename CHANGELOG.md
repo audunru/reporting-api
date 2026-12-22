@@ -1,3 +1,11 @@
+# [4.0.0](https://github.com/audunru/reporting-api/compare/v3.1.0...v4.0.0) (2026-12-22)
+
+* feat!: require PHP 8.4 ([#72](https://github.com/audunru/reporting-api/issues/72)) ([14d7c96](https://github.com/audunru/reporting-api/commit/14d7c96873cebebe736860ec76808d3edfd3bc1f))
+
+### BREAKING CHANGES
+
+* PHP 8.4 is now the minimum required version.
+
 # [3.1.0](https://github.com/audunru/reporting-api/compare/v3.0.6...v3.1.0) (2026-10-30)
 
 
