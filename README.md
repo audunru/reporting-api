@@ -7,7 +7,7 @@ Browsers send batched reports — CSP violations, deprecations, network errors, 
 
 ## Requirements
 
-- PHP 8.3+
+- PHP 8.4+
 - Laravel 13+
 
 ## Installation
